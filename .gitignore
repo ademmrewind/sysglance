@@ -1,0 +1,5 @@
+dist/
+sysglance
+sysglance.exe
+*.test
+coverage.out
